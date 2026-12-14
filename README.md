@@ -17,3 +17,7 @@ This was a group project. The project was completed by a team; my contributions 
 
 ## Privacy
 This public repository does not include private family stories or personal information.
+## Project links
+
+- [School project planning PDF](school-project-materials/Family-Heritage-Planning.pdf)
+- [Open the Base44 prototype](https://enchanted-uae-legacy-vault.base44.app)
